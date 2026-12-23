@@ -1,0 +1,1 @@
+window.CONFIG={url:"https://gwlwekqtesiphkwtpoim.supabase.co",key:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd3bHdla3F0ZXNpcGhrd3Rwb2ltIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwOTA0MDAsImV4cCI6MjExMjY2NjQwMH0.5IJAeKAONaJDEfa4oaDmtVq97n9L4qT-Nc-L3AmDWEs"};

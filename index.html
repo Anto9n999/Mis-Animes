@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mis animes</title>
+<meta name="description" content="Mi lista de animes con sus puntuaciones">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+2:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="estilo.css?v=1798064923"></head><body>
+<header><div class="in">
+  <h1>Mis animes</h1><p id="resumen"></p>
+  <nav><button id="b-anadir" class="pri" hidden>Añadir anime</button><button id="b-cuest" hidden>Cuestionario</button><button id="b-mas">Opciones</button></nav>
+  <div id="rangos" role="group" aria-label="Filtrar por categoría"></div>
+</div></header>
+<main class="in">
+  <div class="filtros">
+    <input id="f-busca" type="search" placeholder="Buscar por título o sobrenombre" aria-label="Buscar">
+    <select id="f-orden" aria-label="Ordenar"><option value="mejor">Mejor nota primero</option><option value="peor">Peor nota primero</option><option value="lista">Orden en que los vi</option><option value="nuevo">Últimos vistos primero</option><option value="az">De la A a la Z</option><option value="anio">Más recientes por año</option></select>
+    <select id="f-genero" aria-label="Género"></select>
+  </div>
+  <p id="cuenta" aria-live="polite"></p>
+  <ul id="lista"></ul>
+</main>
+<dialog id="dlg"></dialog><div id="aviso" role="status"></div>
+<script src="config.js?v=1798064923"></script><script src="app.js?v=1798064923"></script>
+</body></html>
